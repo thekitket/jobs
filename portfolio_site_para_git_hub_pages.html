@@ -1,0 +1,187 @@
+<!-- index.html - Portfólio pronto para publicar no GitHub Pages -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio • Seu Nome</title>
+  <meta name="description" content="Portfólio profissional — projetos, sobre e contato." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa6b2;--accent:#ff6b6b;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,var(--bg),#061021);color:#e6eef6;-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:32px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#ff9a9e,#fecfef);display:flex;align-items:center;justify-content:center;color:#081124;font-weight:700}
+    nav{display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px;border-radius:8px}
+    nav a:hover{color:#fff;background:var(--glass)}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin:48px 0}
+    .hero h1{font-size:clamp(28px,4vw,40px);margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:10px}
+    .btn{background:var(--accent);color:#071123;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .profile{display:flex;flex-direction:column;align-items:center;gap:12px}
+    .avatar{width:160px;height:160px;border-radius:14px;background:linear-gradient(135deg,#7bdff6,#a29bfe);display:flex;align-items:center;justify-content:center;font-weight:700;color:#031123}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+    section.projects{margin:24px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .project{padding:14px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+    .project img{width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+    footer{margin:48px 0 20px;color:var(--muted);font-size:14px;text-align:center}
+    /* responsive */
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .brand .title{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SN</div>
+        <div>
+          <div style="font-weight:700">Seu Nome</div>
+          <div style="font-size:13px;color:var(--muted)">Produtor(a) cultural • Motion Designer • Colorista</div>
+        </div>
+      </div>
+      <nav aria-label="menu">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a href="#" id="themeToggle" title="Alternar tema">Tema</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Olá — eu sou Seu Nome.</h1>
+          <p>Sou produtor(a) audiovisual e social media. Aqui reúno projetos, vídeos e trabalhos que contem histórias e fortalecem cultura e comunidade.</p>
+          <div class="cta">
+            <a class="btn" href="#projetos">Ver Projetos</a>
+            <a class="btn ghost" href="#contato">Contratar</a>
+          </div>
+
+          <section id="projetos" class="projects">
+            <h2 style="margin-top:28px">Projetos em destaque</h2>
+            <div class="grid">
+              <article class="project card">
+                <img src="https://picsum.photos/seed/p1/800/600" alt="Projeto 1">
+                <h3>Projeto Mães de Axé</h3>
+                <p style="color:var(--muted);margin:6px 0 10px">Média-metragem que explora maternidade e espiritualidade no terreiro de Umbanda.</p>
+                <p style="margin:0;font-size:13px;color:var(--muted)">Roles: direção, roteiro, produção.</p>
+              </article>
+
+              <article class="project card">
+                <img src="https://picsum.photos/seed/p2/800/600" alt="Projeto 2">
+                <h3>ATOXXÁ — Álbum Visual</h3>
+                <p style="color:var(--muted);margin:6px 0 10px">Documentação e clipes do novo álbum do grupo ATOXXÁ.</p>
+                <p style="margin:0;font-size:13px;color:var(--muted)">Roles: direção de fotografia, edição.</p>
+              </article>
+
+              <article class="project card">
+                <img src="https://picsum.photos/seed/p3/800/600" alt="Projeto 3">
+                <h3>Toré de Caboclo</h3>
+                <p style="color:var(--muted);margin:6px 0 10px">Registro da festa anual na Tenda do Caboclo Sete Flechas.</p>
+                <p style="margin:0;font-size:13px;color:var(--muted)">Roles: produção, captação histórica.</p>
+              </article>
+
+            </div>
+          </section>
+        </div>
+
+        <aside class="card profile">
+          <div class="avatar">SN</div>
+          <div style="text-align:center">
+            <div style="font-weight:700">Seu Nome</div>
+            <div style="font-size:13px;color:var(--muted)">Produtora cultural • Motion Designer</div>
+          </div>
+          <div class="skills" aria-hidden>
+            <span class="skill">After Effects</span>
+            <span class="skill">Edição</span>
+            <span class="skill">Direção</span>
+            <span class="skill">Captação</span>
+          </div>
+        </aside>
+      </section>
+
+      <section id="sobre" class="card" style="margin-bottom:18px">
+        <h2>Sobre mim</h2>
+        <p style="color:var(--muted)">Sou produtor(a) audiovisual com trabalhos em documentários e projetos culturais. Gosto de contar histórias que valorizam ancestralidade, comunidade e resistência cultural. Disponível para projetos, colaborações e trabalhos remunerados.</p>
+      </section>
+
+      <section id="contato" class="card">
+        <h2>Contato</h2>
+        <p style="color:var(--muted)">Quer trabalhar junto? Me chama:</p>
+        <ul style="margin:0;padding-left:18px;color:var(--muted)">
+          <li>Email: <a href="mailto:seu.email@exemplo.com" style="color:var(--accent);text-decoration:none">seu.email@exemplo.com</a></li>
+          <li>Telefone/WhatsApp: <span style="color:var(--muted)">(XX) 9XXXX-XXXX</span></li>
+          <li>Instagram: <a href="https://instagram.com/seuusuario" target="_blank" rel="noopener" style="color:var(--accent)">@seuusuario</a></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Seu Nome — Portfólio</div>
+    </footer>
+  </div>
+
+  <script>
+    // small scripts: year and theme toggler (light mode by inverting colors)
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const themeToggle = document.getElementById('themeToggle');
+    let light = false;
+    themeToggle.addEventListener('click', (e)=>{
+      e.preventDefault();
+      light = !light;
+      if(light){
+        document.documentElement.style.setProperty('--bg','#f7fafc');
+        document.documentElement.style.setProperty('--card','#ffffff');
+        document.documentElement.style.setProperty('--muted','#475569');
+        document.documentElement.style.setProperty('--accent','#0ea5a0');
+        document.documentElement.style.setProperty('--glass','rgba(0,0,0,0.03)');
+        document.body.style.color = '#06202b';
+      } else {
+        document.documentElement.style.setProperty('--bg','#0f1724');
+        document.documentElement.style.setProperty('--card','#0b1220');
+        document.documentElement.style.setProperty('--muted','#9aa6b2');
+        document.documentElement.style.setProperty('--accent','#ff6b6b');
+        document.documentElement.style.setProperty('--glass','rgba(255,255,255,0.03)');
+        document.body.style.color = '#e6eef6';
+      }
+    });
+  </script>
+
+  <!--
+    README / Instruções para publicar no GitHub Pages
+
+    1) Crie um repositório novo no GitHub (por exemplo: username.github.io ou portfolio)
+    2) No seu computador: clone o repositório e copie este arquivo para a raiz como index.html
+       git clone https://github.com/SEU_USUARIO/REPO.git
+       cd REPO
+       (colocar index.html)
+       git add index.html
+       git commit -m "Add portfolio"
+       git push origin main
+
+    3) Se o repo for chamado username.github.io -> o site será publicado automaticamente em https://username.github.io
+       Se o repo for outro nome, habilite GitHub Pages nas configurações do repositório (Settings > Pages) e escolha branch 'main' (ou gh-pages) e root '/'
+
+    4) Para atualizar: modifique index.html, commit e push novamente.
+
+    Dicas:
+    - Substitua textos e imagens (use pasta /assets para imagens). Para imagens locais, crie pasta 'assets' e use <img src="assets/nome.jpg">.
+    - Adicione um arquivo CNAME se quiser usar domínio personalizado.
+    - Para múltiplas páginas, crie outras .html e links entre elas.
+  -->
+</body>
+</html>
